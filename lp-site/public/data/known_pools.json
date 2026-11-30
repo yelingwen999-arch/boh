@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T15:51:34+00:00",
+ "updated": "2026-11-30T00:24:34+00:00",
  "pools": [
   "base|0x086a1447d0851f0aea9d09d6c547fec8e97be413",
   "base|0x0bf58fe0fac935ac69595c19b12ba0d75e3f8c0e",
@@ -78,6 +78,7 @@
   "bsc|0xafab4441d8b354bba790229c0e235e7e6187b3d0",
   "bsc|0xb0f5e5400e8f0f7c242f2b7740c004f020579c41",
   "bsc|0xb2b049ca157e1b9dd4000c4207a3681ef9bdec28",
+  "bsc|0xbce9bb843985bac3bc9f2a042f63e8ddddc39b98",
   "bsc|0xc2151a561e928d16576d75ea88544543ac63d80b",
   "bsc|0xcc2bffaec373a6004bb6ccc8a62cdd66061f7c6a",
   "bsc|0xd2c580195bd00297f97ad8f7eb9e7ff87b8d5ab19a5b500a031855d32ba79f4a",
