@@ -1,250 +1,164 @@
 {
- "generatedAt": "2026-12-04T08:13:36+00:00",
+ "generatedAt": "2026-12-04T21:03:30+00:00",
  "baseline": true,
- "prevUpdated": "2026-12-03T07:04:44+00:00",
- "nowUpdated": "2026-12-04T08:13:35+00:00",
- "n": 18,
+ "prevUpdated": "2026-12-04T08:13:35+00:00",
+ "nowUpdated": "2026-12-04T21:03:29+00:00",
+ "n": 12,
  "alerts": [
   {
    "type": "share_risk",
    "level": "warn",
    "title": "占比过高 · DJT/USDC · Solana · ?",
-   "detail": "按本金 $10,000 算，占池子 11.1%（TVL $80.0K）— 你即市场",
+   "detail": "按本金 $10,000 算，占池子 11.5%（TVL $76.6K）— 你即市场",
    "pool": "solana|7gkb2d1sqhuygkrspdu5cma4tk9efijhouyituabdjcg",
    "prev": {
-    "share": 0
-   },
-   "now": {
     "share": 11.11
-   }
-  },
-  {
-   "type": "share_risk",
-   "level": "warn",
-   "title": "占比过高 · GLD/USDC · Solana · ?",
-   "detail": "按本金 $10,000 算，占池子 7.6%（TVL $122.0K）— 你即市场",
-   "pool": "solana|5tgludhm9phtqbtfymvdarbd59aymyyimxxwbffzetv9",
-   "prev": {
-    "share": 7.36
    },
    "now": {
-    "share": 7.57
+    "share": 11.54
    }
   },
   {
    "type": "share_risk",
    "level": "warn",
-   "title": "占比过高 · GOOGL/USDC · Solana · ?",
-   "detail": "按本金 $10,000 算，占池子 8.6%（TVL $106.1K）— 你即市场",
-   "pool": "solana|gxgcvohks4ywz2dqyml2vgxdlvhcwgsy76mmjbkejnzk",
+   "title": "占比过高 · TSLA/USDT · BNB Chain · ?",
+   "detail": "按本金 $10,000 算，占池子 9.2%（TVL $98.2K）— 你即市场",
+   "pool": "bsc|0xf449d597cef44fcb9fdba861427d066c585c450d",
    "prev": {
     "share": 0
    },
    "now": {
-    "share": 8.61
+    "share": 9.24
    }
   },
   {
    "type": "share_risk",
    "level": "warn",
-   "title": "占比过高 · SPY/USDT · BNB Chain · 0.01%",
-   "detail": "按本金 $10,000 算，占池子 5.6%（TVL $167.9K）— 你即市场",
-   "pool": "bsc|0x7aa6d92fc369a8c1edc631a3aac44efb0808ddbf",
+   "title": "占比过高 · ORCL/USDC · Base · 0.092%",
+   "detail": "按本金 $10,000 算，占池子 13.3%（TVL $65.3K）— 你即市场",
+   "pool": "base|0x62b5452e80e50b047dcf6dd3fb6a1d266c678eb5",
    "prev": {
-    "share": 5.45
+    "share": 3.51
    },
    "now": {
-    "share": 5.62
+    "share": 13.27
    }
   },
   {
    "type": "share_risk",
    "level": "warn",
-   "title": "占比过高 · COIN/USDG · Robinhood · 0.05%",
-   "detail": "按本金 $10,000 算，占池子 15.2%（TVL $55.7K）— 你即市场",
-   "pool": "robinhood|0x3a6ec0aa6c702323414d449b5f60f4b742a82ded",
+   "title": "占比过高 · NFLX/USDC · Base · 0.023%",
+   "detail": "按本金 $10,000 算，占池子 28.8%（TVL $24.7K）— 你即市场",
+   "pool": "base|0x67ba8dbedc6d7f93f0f5967aa2420715f1edc756",
    "prev": {
-    "share": 0
+    "share": 3.65
    },
    "now": {
-    "share": 15.22
+    "share": 28.84
    }
   },
   {
    "type": "share_risk",
    "level": "warn",
-   "title": "占比过高 · AAPL/WETH · Robinhood · 0.05%",
-   "detail": "按本金 $10,000 算，占池子 7.1%（TVL $130.4K）— 你即市场",
-   "pool": "robinhood|0x8bb3514e2204e1cdf3ac149efee7ff04d91b719f",
+   "title": "占比过高 · GOOGL/USDG · Robinhood · 0.014%",
+   "detail": "按本金 $10,000 算，占池子 27.3%（TVL $26.6K）— 你即市场",
+   "pool": "robinhood|0x845c8384db587aec362e276d705cc333ba525ee3",
    "prev": {
-    "share": 0
+    "share": 23.52
    },
    "now": {
-    "share": 7.12
+    "share": 27.33
    }
   },
   {
    "type": "share_risk",
    "level": "warn",
-   "title": "占比过高 · GLD/WETH · Robinhood · 0.05%",
-   "detail": "按本金 $10,000 算，占池子 10.3%（TVL $86.6K）— 你即市场",
-   "pool": "robinhood|0x26250ba84465454bc731f710e46f1f32b167d66b",
-   "prev": {
-    "share": 9.98
-   },
-   "now": {
-    "share": 10.35
-   }
-  },
-  {
-   "type": "share_risk",
-   "level": "warn",
-   "title": "占比过高 · MU/USDG · Robinhood · ?",
-   "detail": "按本金 $10,000 算，占池子 10.1%（TVL $89.4K）— 你即市场",
-   "pool": "robinhood|0x4538681130d33cb1e3f7495f733caea3a678a299",
+   "title": "占比过高 · GOOGL/USDT · BNB Chain · ?",
+   "detail": "按本金 $10,000 算，占池子 5.5%（TVL $172.4K）— 你即市场",
+   "pool": "bsc|0x33299e5499a33bb122a6d6fe5214cdad9dc19478",
    "prev": {
     "share": 0
    },
    "now": {
-    "share": 10.06
+    "share": 5.48
    }
   },
   {
    "type": "share_risk",
    "level": "warn",
-   "title": "占比过高 · TSLA/USDG · Robinhood · ?",
-   "detail": "按本金 $10,000 算，占池子 5.5%（TVL $172.2K）— 你即市场",
-   "pool": "robinhood|0x99932c7660dd58cf19f0e82e97f288d88d033480",
+   "title": "占比过高 · GME/USDT · BNB Chain · ?",
+   "detail": "按本金 $10,000 算，占池子 15.9%（TVL $53.0K）— 你即市场",
+   "pool": "bsc|0xc742972221396ccc7cfd2c0ec9e5f2412cf651f5",
    "prev": {
     "share": 0
    },
    "now": {
-    "share": 5.49
+    "share": 15.89
    }
   },
   {
    "type": "share_risk",
    "level": "warn",
-   "title": "占比过高 · CRCL/USDT · BNB Chain · ?",
-   "detail": "按本金 $10,000 算，占池子 7.4%（TVL $124.9K）— 你即市场",
-   "pool": "bsc|0xdc2b2f96bc1eb01e7286c688d5354e081af188c4",
-   "prev": {
-    "share": 7.23
-   },
-   "now": {
-    "share": 7.41
-   }
-  },
-  {
-   "type": "share_risk",
-   "level": "warn",
-   "title": "占比过高 · SKHY/USDC · Base · 0.171%",
-   "detail": "按本金 $10,000 算，占池子 12.6%（TVL $69.5K）— 你即市场",
-   "pool": "base|0xebc746a47ebb274de1dbdc9a465e6c5c2301c5da",
+   "title": "占比过高 · MUB/USDT · BNB Chain · ?",
+   "detail": "按本金 $10,000 算，占池子 5.9%（TVL $158.5K）— 你即市场",
+   "pool": "bsc|0x0742bffd9b916e452eb6af32536452830f16958c",
    "prev": {
     "share": 0
    },
    "now": {
-    "share": 12.57
-   }
-  },
-  {
-   "type": "share_risk",
-   "level": "warn",
-   "title": "占比过高 · AMC/USDG · Robinhood · 0.1%",
-   "detail": "按本金 $10,000 算，占池子 6.0%（TVL $156.0K）— 你即市场",
-   "pool": "robinhood|0x7499938c352d5b5b8f0c648722aca5ee964ef9b85c3a3041f1ec379726291d9d",
-   "prev": {
-    "share": 3.99
-   },
-   "now": {
-    "share": 6.02
-   }
-  },
-  {
-   "type": "share_risk",
-   "level": "warn",
-   "title": "占比过高 · SNDK/USDT · BNB Chain · 0.25%",
-   "detail": "按本金 $10,000 算，占池子 10.9%（TVL $81.5K）— 你即市场",
-   "pool": "bsc|0xe4b5403f5103b02d1e8193b0d7d76d49f3f8ad77",
-   "prev": {
-    "share": 0
-   },
-   "now": {
-    "share": 10.93
+    "share": 5.93
    }
   },
   {
    "type": "tvl_swing",
    "level": "warn",
-   "title": "TVL 骤降 · AMC/USDG · Robinhood · 0.1%",
-   "detail": "$240.5K → $156.0K（-35%）",
-   "pool": "robinhood|0x7499938c352d5b5b8f0c648722aca5ee964ef9b85c3a3041f1ec379726291d9d",
+   "title": "TVL 骤降 · ORCL/USDC · Base · 0.092%",
+   "detail": "$274.6K → $65.3K（-76%）",
+   "pool": "base|0x62b5452e80e50b047dcf6dd3fb6a1d266c678eb5",
    "prev": {
-    "tvl": 240495.5798
+    "tvl": 274595.7878
    },
    "now": {
-    "tvl": 156047.1539
+    "tvl": 65329.5708
    }
   },
   {
-   "type": "apr_jump",
-   "level": "info",
-   "title": "APR 飙升 · MU/USDC · Solana · ?",
-   "detail": "115% → 186%（+62%） · TVL $2.78M",
-   "pool": "solana|13mex6gjradjnudmtoagszgewhlh7fzscuqs9mc5nyf5",
+   "type": "tvl_swing",
+   "level": "warn",
+   "title": "TVL 骤降 · NFLX/USDC · Base · 0.023%",
+   "detail": "$264.3K → $24.7K（-91%）",
+   "pool": "base|0x67ba8dbedc6d7f93f0f5967aa2420715f1edc756",
    "prev": {
-    "apr": 114.64837,
-    "tvl": 2793065.4698
+    "tvl": 264271.0933
    },
    "now": {
-    "apr": 185.69466,
-    "tvl": 2784087.2892
+    "tvl": 24671.2127
    }
   },
   {
-   "type": "apr_jump",
+   "type": "new_pool",
    "level": "info",
-   "title": "APR 飙升 · CRCL/USDC · Solana · ?",
-   "detail": "27% → 99%（+263%） · TVL $2.17M",
-   "pool": "solana|gyqhjudztiw7i52xv1qohde6ejr6eszpsrbvikgzyafv",
-   "prev": {
-    "apr": 27.28,
-    "tvl": 2249380.7359
-   },
+   "title": "新池上线 · MUB/USDT · BNB Chain · ?",
+   "detail": "TVL $158.5K · APY 未知",
+   "pool": "bsc|0x0742bffd9b916e452eb6af32536452830f16958c",
+   "prev": null,
    "now": {
-    "apr": 98.96,
-    "tvl": 2171205.2297
+    "tvl": 158495.6449,
+    "apr": null
    }
   },
   {
-   "type": "apr_jump",
+   "type": "top_rank",
    "level": "info",
-   "title": "APR 飙升 · SKHY/USDC · Solana · ?",
-   "detail": "35% → 81%（+131%） · TVL $2.21M",
-   "pool": "solana|dpau7wdymxdgnafzqymfynqmtjzcorsspa2legh71hgi",
+   "title": "新进 APR 前 5 · SPCX/USDC · Solana · ?",
+   "detail": "上次第 6 名 → 当前第 3 名 · APY 144%",
+   "pool": "solana|fjuby7jjf9dxj9d3r7chpvcnofw2iqxf7f7p3vqx4jza",
    "prev": {
-    "apr": 35.05603,
-    "tvl": 2304096.9295
+    "rank": 6
    },
    "now": {
-    "apr": 81.10444,
-    "tvl": 2205307.7504
-   }
-  },
-  {
-   "type": "apr_jump",
-   "level": "info",
-   "title": "APR 飙升 · TSLA/USDC · Solana · ?",
-   "detail": "16% → 33%（+104%） · TVL $2.03M",
-   "pool": "solana|8adabqktrs6hvmjyc6ezebgdiaxhlygridwkwwp1npff",
-   "prev": {
-    "apr": 16.21,
-    "tvl": 2181670.768
-   },
-   "now": {
-    "apr": 33.08,
-    "tvl": 2027848.1995
+    "rank": 3,
+    "apr": 143.52
    }
   }
  ]
