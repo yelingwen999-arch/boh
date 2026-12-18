@@ -1,143 +1,113 @@
 {
- "generatedAt": "2026-12-18T04:52:34+00:00",
+ "generatedAt": "2026-12-18T12:44:24+00:00",
  "baseline": true,
- "prevUpdated": "2026-12-17T22:29:35+00:00",
- "nowUpdated": "2026-12-18T04:52:34+00:00",
- "n": 10,
+ "prevUpdated": "2026-12-18T04:52:34+00:00",
+ "nowUpdated": "2026-12-18T12:44:23+00:00",
+ "n": 8,
  "alerts": [
   {
    "type": "share_risk",
    "level": "warn",
-   "title": "占比过高 · DJT/WETH · Robinhood · 0.3%",
-   "detail": "按本金 $10,000 算，占池子 13.9%（TVL $61.7K）— 你即市场",
-   "pool": "robinhood|0x81b4caac5d313ea0c831c4d16f8c23937602dcf1",
+   "title": "占比过高 · GOOGL/USDG · Robinhood · 0.014%",
+   "detail": "按本金 $10,000 算，占池子 14.9%（TVL $57.0K）— 你即市场",
+   "pool": "robinhood|0x845c8384db587aec362e276d705cc333ba525ee3",
    "prev": {
-    "share": 0
+    "share": 12.49
    },
    "now": {
-    "share": 13.95
+    "share": 14.94
    }
   },
   {
    "type": "share_risk",
    "level": "warn",
-   "title": "占比过高 · DJT/SOL · Solana · ?",
-   "detail": "按本金 $10,000 算，占池子 31.4%（TVL $21.8K）— 你即市场",
-   "pool": "solana|8aw7uadspzcshkaxvn2ugvlixzhzy9dhgkc43rvhncpt",
+   "title": "占比过高 · AMC/USDC · Solana · ?",
+   "detail": "按本金 $10,000 算，占池子 20.7%（TVL $38.4K）— 你即市场",
+   "pool": "solana|crq38vjwre7tb4iabufaatth6qukaidqtmdueijkgox4",
    "prev": {
-    "share": 0
+    "share": 19.93
    },
    "now": {
-    "share": 31.42
+    "share": 20.66
    }
   },
   {
    "type": "share_risk",
    "level": "warn",
-   "title": "占比过高 · QQQ/USDT · BNB Chain · 0.01%",
-   "detail": "按本金 $10,000 算，占池子 5.9%（TVL $160.7K）— 你即市场",
-   "pool": "bsc|0xe531fcb1f5a195de7608b9f4f9518544c2cdb693",
+   "title": "占比过高 · SPCX/USDG · Robinhood · 0.027%",
+   "detail": "按本金 $10,000 算，占池子 5.0%（TVL $188.8K）— 你即市场",
+   "pool": "robinhood|0x79ac9e4f5382b2157ad06ce57392ad3677a09c83",
    "prev": {
-    "share": 0
+    "share": 4.12
    },
    "now": {
-    "share": 5.86
+    "share": 5.03
    }
   },
   {
-   "type": "volume_dry",
+   "type": "share_risk",
    "level": "warn",
-   "title": "量能萎缩 · PLTR/USDC · Base · 0.059%",
-   "detail": "7 日均量 / 30 日均量 = 39%（$792.3K / $2.04M）",
+   "title": "占比过高 · MSFT/USDC · Base · 0.095%",
+   "detail": "按本金 $10,000 算，占池子 6.9%（TVL $135.5K）— 你即市场",
+   "pool": "base|0x2740c0faab738f6e346e545fde02aef9b1a01ee7",
+   "prev": {
+    "share": 5.41
+   },
+   "now": {
+    "share": 6.87
+   }
+  },
+  {
+   "type": "share_risk",
+   "level": "warn",
+   "title": "占比过高 · PLTR/USDC · Base · 0.162%",
+   "detail": "按本金 $10,000 算，占池子 7.1%（TVL $131.6K）— 你即市场",
    "pool": "base|0xa0473ced0cd1bfb857e3e04b5fa4b6af18c5e44d",
    "prev": {
-    "ratio": 48.6
+    "share": 6.9
    },
    "now": {
-    "ratio": 38.9
+    "share": 7.06
    }
   },
   {
-   "type": "volume_dry",
+   "type": "share_risk",
    "level": "warn",
-   "title": "量能萎缩 · SPCX/USDC · Solana · ?",
-   "detail": "7 日均量 / 30 日均量 = 36%（$1.32M / $3.62M）",
-   "pool": "solana|fjuby7jjf9dxj9d3r7chpvcnofw2iqxf7f7p3vqx4jza",
+   "title": "占比过高 · META/USDG · Robinhood · 0.05%",
+   "detail": "按本金 $10,000 算，占池子 6.1%（TVL $154.2K）— 你即市场",
+   "pool": "robinhood|0xbfeb2e8adc8ad18878cb4c625e24030b9671e44d",
    "prev": {
-    "ratio": 52.2
+    "share": 2.75
    },
    "now": {
-    "ratio": 36.4
+    "share": 6.09
    }
   },
   {
-   "type": "volume_dry",
+   "type": "tvl_swing",
    "level": "warn",
-   "title": "量能萎缩 · META/USDC · Solana · ?",
-   "detail": "7 日均量 / 30 日均量 = 37%（$242.3K / $660.3K）",
-   "pool": "solana|3l7kbpvaaqa4utecagqysm6ucq5f3szm9zaykxqyt63j",
+   "title": "TVL 骤降 · META/USDG · Robinhood · 0.05%",
+   "detail": "$354.2K → $154.2K（-56%）",
+   "pool": "robinhood|0xbfeb2e8adc8ad18878cb4c625e24030b9671e44d",
    "prev": {
-    "ratio": 46.0
+    "tvl": 354194.4066
    },
    "now": {
-    "ratio": 36.7
+    "tvl": 154193.9429
    }
   },
   {
-   "type": "apr_jump",
+   "type": "top_rank",
    "level": "info",
-   "title": "APR 飙升 · SKHY/USDC · Solana · ?",
-   "detail": "97% → 308%（+217%） · TVL $2.01M",
-   "pool": "solana|dpau7wdymxdgnafzqymfynqmtjzcorsspa2legh71hgi",
+   "title": "新进 APR 前 5 · HOOD/USDC · Base · 0.084%",
+   "detail": "上次第 6 名 → 当前第 5 名 · APY 498%",
+   "pool": "base|0x25b45ff27bd03dafa0c0bf458762ffd0911fa9de",
    "prev": {
-    "apr": 97.14896,
-    "tvl": 1992733.0381
+    "rank": 6
    },
    "now": {
-    "apr": 307.55448,
-    "tvl": 2008605.629
-   }
-  },
-  {
-   "type": "apr_jump",
-   "level": "info",
-   "title": "APR 飙升 · MSTR/SOL · Solana · ?",
-   "detail": "35% → 67%（+91%） · TVL $692.4K",
-   "pool": "solana|2ngtup7xa581dqx9ujkgrqxmkuehy3k4sdfpebeorg2j",
-   "prev": {
-    "apr": 35.1,
-    "tvl": 714142.0143
-   },
-   "now": {
-    "apr": 66.95,
-    "tvl": 692395.1896
-   }
-  },
-  {
-   "type": "apr_jump",
-   "level": "info",
-   "title": "APR 飙升 · META/USDC · Solana · ?",
-   "detail": "28% → 48%（+68%） · TVL $926.9K",
-   "pool": "solana|3l7kbpvaaqa4utecagqysm6ucq5f3szm9zaykxqyt63j",
-   "prev": {
-    "apr": 28.42,
-    "tvl": 916448.4435
-   },
-   "now": {
-    "apr": 47.88,
-    "tvl": 926914.8642
-   }
-  },
-  {
-   "type": "new_pool",
-   "level": "info",
-   "title": "新池上线 · DJT/WETH · Robinhood · 0.3%",
-   "detail": "TVL $61.7K · APY 1099%",
-   "pool": "robinhood|0x81b4caac5d313ea0c831c4d16f8c23937602dcf1",
-   "prev": null,
-   "now": {
-    "tvl": 61696.6894,
-    "apr": 1098.55042
+    "rank": 5,
+    "apr": 498.13259
    }
   }
  ]
