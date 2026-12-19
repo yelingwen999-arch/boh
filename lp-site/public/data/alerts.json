@@ -1,91 +1,48 @@
 {
- "generatedAt": "2026-12-19T12:14:20+00:00",
+ "generatedAt": "2026-12-19T17:16:30+00:00",
  "baseline": true,
- "prevUpdated": "2026-12-19T04:47:01+00:00",
- "nowUpdated": "2026-12-19T12:14:19+00:00",
- "n": 6,
+ "prevUpdated": "2026-12-19T12:14:19+00:00",
+ "nowUpdated": "2026-12-19T17:16:30+00:00",
+ "n": 3,
  "alerts": [
   {
    "type": "share_risk",
    "level": "warn",
-   "title": "占比过高 · GOOGL/USDG · Robinhood · 0.014%",
-   "detail": "按本金 $10,000 算，占池子 11.8%（TVL $74.8K）— 你即市场",
-   "pool": "robinhood|0x845c8384db587aec362e276d705cc333ba525ee3",
-   "prev": {
-    "share": 10.58
-   },
-   "now": {
-    "share": 11.8
-   }
-  },
-  {
-   "type": "share_risk",
-   "level": "warn",
-   "title": "占比过高 · PLTR/USDC · Base · 0.053%",
-   "detail": "按本金 $10,000 算，占池子 7.0%（TVL $133.2K）— 你即市场",
-   "pool": "base|0xa0473ced0cd1bfb857e3e04b5fa4b6af18c5e44d",
-   "prev": {
-    "share": 6.41
-   },
-   "now": {
-    "share": 6.98
-   }
-  },
-  {
-   "type": "share_risk",
-   "level": "warn",
-   "title": "占比过高 · GLD/USDC · Solana · ?",
-   "detail": "按本金 $10,000 算，占池子 5.5%（TVL $171.3K）— 你即市场",
-   "pool": "solana|5tgludhm9phtqbtfymvdarbd59aymyyimxxwbffzetv9",
-   "prev": {
-    "share": 5.29
-   },
-   "now": {
-    "share": 5.52
-   }
-  },
-  {
-   "type": "apr_jump",
-   "level": "info",
-   "title": "APR 飙升 · AMC/USDC · Solana · ?",
-   "detail": "160% → 389%（+143%） · TVL $61.7K",
+   "title": "占比过高 · AMC/USDC · Solana · ?",
+   "detail": "按本金 $10,000 算，占池子 14.3%（TVL $60.0K）— 你即市场",
    "pool": "solana|crq38vjwre7tb4iabufaatth6qukaidqtmdueijkgox4",
    "prev": {
-    "apr": 159.97,
-    "tvl": 60725.6368
+    "share": 13.95
    },
    "now": {
-    "apr": 389.04,
-    "tvl": 61681.5049
+    "share": 14.28
    }
   },
   {
-   "type": "apr_jump",
-   "level": "info",
-   "title": "APR 飙升 · META/USDG · Robinhood · 0.05%",
-   "detail": "0% → 37%（+12348%） · TVL $356.8K",
-   "pool": "robinhood|0xbfeb2e8adc8ad18878cb4c625e24030b9671e44d",
+   "type": "share_risk",
+   "level": "warn",
+   "title": "占比过高 · MSFT/USDC · Base · 0.151%",
+   "detail": "按本金 $10,000 算，占池子 5.7%（TVL $165.2K）— 你即市场",
+   "pool": "base|0x2740c0faab738f6e346e545fde02aef9b1a01ee7",
    "prev": {
-    "apr": 0.29627,
-    "tvl": 356513.8735
+    "share": 5.0
    },
    "now": {
-    "apr": 36.87842,
-    "tvl": 356791.8884
+    "share": 5.71
    }
   },
   {
    "type": "top_rank",
    "level": "info",
-   "title": "新进 APR 前 5 · AMC/USDC · Solana · ?",
-   "detail": "上次第 9 名 → 当前第 3 名 · APY 389%",
-   "pool": "solana|crq38vjwre7tb4iabufaatth6qukaidqtmdueijkgox4",
+   "title": "新进 APR 前 5 · HOOD/USDC · Base · 0.011%",
+   "detail": "上次第 6 名 → 当前第 4 名 · APY 265%",
+   "pool": "base|0x25b45ff27bd03dafa0c0bf458762ffd0911fa9de",
    "prev": {
-    "rank": 9
+    "rank": 6
    },
    "now": {
-    "rank": 3,
-    "apr": 389.04
+    "rank": 4,
+    "apr": 265.16341
    }
   }
  ]
