@@ -1,150 +1,159 @@
 {
- "generatedAt": "2026-12-23T13:51:47+00:00",
+ "generatedAt": "2026-12-23T23:17:01+00:00",
  "baseline": true,
- "prevUpdated": "2026-12-23T05:38:38+00:00",
- "nowUpdated": "2026-12-23T13:51:47+00:00",
+ "prevUpdated": "2026-12-23T13:51:47+00:00",
+ "nowUpdated": "2026-12-23T23:17:00+00:00",
  "n": 11,
  "alerts": [
   {
-   "type": "share_risk",
+   "type": "apr_jump",
    "level": "warn",
-   "title": "占比过高 · GOOGL/USDG · Robinhood · 0.014%",
-   "detail": "按本金 $10,000 算，占池子 20.1%（TVL $39.6K）— 你即市场",
-   "pool": "robinhood|0x845c8384db587aec362e276d705cc333ba525ee3",
+   "title": "APR 飙升 · AMC/USDC · Solana · ? ⚠️微型池",
+   "detail": "281% → 551%（+96%） · TVL $36.5K",
+   "pool": "solana|crq38vjwre7tb4iabufaatth6qukaidqtmdueijkgox4",
    "prev": {
-    "share": 15.2
+    "apr": 281.1,
+    "tvl": 38986.1249
    },
    "now": {
-    "share": 20.14
-   }
-  },
-  {
-   "type": "share_risk",
-   "level": "warn",
-   "title": "占比过高 · MU/USDG · Robinhood · 0.021%",
-   "detail": "按本金 $10,000 算，占池子 14.9%（TVL $57.1K）— 你即市场",
-   "pool": "robinhood|0x2c5e1da832751a260682d7b3816cdf911e257b96",
-   "prev": {
-    "share": 0
-   },
-   "now": {
-    "share": 14.9
+    "apr": 551.16,
+    "tvl": 36507.9324
    }
   },
   {
    "type": "share_risk",
    "level": "warn",
    "title": "占比过高 · AMC/USDC · Solana · ?",
-   "detail": "按本金 $10,000 算，占池子 20.4%（TVL $39.0K）— 你即市场",
+   "detail": "按本金 $10,000 算，占池子 21.5%（TVL $36.5K）— 你即市场",
    "pool": "solana|crq38vjwre7tb4iabufaatth6qukaidqtmdueijkgox4",
    "prev": {
-    "share": 0
-   },
-   "now": {
     "share": 20.41
+   },
+   "now": {
+    "share": 21.5
    }
   },
   {
    "type": "share_risk",
    "level": "warn",
-   "title": "占比过高 · DJT/USDG · Robinhood · 1.0%",
-   "detail": "按本金 $10,000 算，占池子 17.6%（TVL $46.7K）— 你即市场",
-   "pool": "robinhood|0x31a89afd92f9397465649ad03226c52292fc1ae5",
+   "title": "占比过高 · DJT/USDC · Solana · ?",
+   "detail": "按本金 $10,000 算，占池子 13.6%（TVL $63.5K）— 你即市场",
+   "pool": "solana|7gkb2d1sqhuygkrspdu5cma4tk9efijhouyituabdjcg",
+   "prev": {
+    "share": 11.85
+   },
+   "now": {
+    "share": 13.6
+   }
+  },
+  {
+   "type": "share_risk",
+   "level": "warn",
+   "title": "占比过高 · GLD/USDG · Robinhood · 0.089%",
+   "detail": "按本金 $10,000 算，占池子 8.3%（TVL $110.0K）— 你即市场",
+   "pool": "robinhood|0x17e5bd3ab5f33fbe2e1dc40d6580be42c86e38ad",
    "prev": {
     "share": 0
    },
    "now": {
-    "share": 17.65
+    "share": 8.33
    }
   },
   {
    "type": "share_risk",
    "level": "warn",
-   "title": "占比过高 · MSFT/USDC · Base · 0.418%",
-   "detail": "按本金 $10,000 算，占池子 7.8%（TVL $118.4K）— 你即市场",
-   "pool": "base|0x2740c0faab738f6e346e545fde02aef9b1a01ee7",
+   "title": "占比过高 · SPY/USDC · Solana · ?",
+   "detail": "按本金 $10,000 算，占池子 5.4%（TVL $174.5K）— 你即市场",
+   "pool": "solana|4pczcveiyyt4efndxudl2tjf8vgmgimxrzwq6finxhrw",
    "prev": {
-    "share": 5.7
+    "share": 5.28
    },
    "now": {
-    "share": 7.79
-   }
-  },
-  {
-   "type": "share_risk",
-   "level": "warn",
-   "title": "占比过高 · PLTR/USDC · Base · 0.11%",
-   "detail": "按本金 $10,000 算，占池子 7.2%（TVL $129.1K）— 你即市场",
-   "pool": "base|0xa0473ced0cd1bfb857e3e04b5fa4b6af18c5e44d",
-   "prev": {
-    "share": 6.96
-   },
-   "now": {
-    "share": 7.19
+    "share": 5.42
    }
   },
   {
    "type": "share_risk",
    "level": "warn",
    "title": "占比过高 · DJT/USDT · BNB Chain · 0.25%",
-   "detail": "按本金 $10,000 算，占池子 34.3%（TVL $19.2K）— 你即市场",
+   "detail": "按本金 $10,000 算，占池子 42.9%（TVL $13.3K）— 你即市场",
    "pool": "bsc|0x9aadbd51515432dbb77c0a7f69c2b2c211f0c837",
    "prev": {
-    "share": 0
-   },
-   "now": {
     "share": 34.28
-   }
-  },
-  {
-   "type": "share_risk",
-   "level": "warn",
-   "title": "占比过高 · GOOGL/USDT · BNB Chain · ?",
-   "detail": "按本金 $10,000 算，占池子 10.0%（TVL $89.7K）— 你即市场",
-   "pool": "bsc|0x33299e5499a33bb122a6d6fe5214cdad9dc19478",
-   "prev": {
-    "share": 0
    },
    "now": {
-    "share": 10.03
+    "share": 42.9
    }
   },
   {
-   "type": "share_risk",
-   "level": "warn",
-   "title": "占比过高 · CRCL/USDT · BNB Chain · ?",
-   "detail": "按本金 $10,000 算，占池子 5.4%（TVL $175.8K）— 你即市场",
-   "pool": "bsc|0xdc2b2f96bc1eb01e7286c688d5354e081af188c4",
-   "prev": {
-    "share": 4.71
-   },
-   "now": {
-    "share": 5.38
-   }
-  },
-  {
-   "type": "new_pool",
+   "type": "apr_jump",
    "level": "info",
-   "title": "新池上线 · DJT/USDG · Robinhood · 1.0%",
-   "detail": "TVL $46.7K · APY 264%",
+   "title": "APR 飙升 · DJT/USDG · Robinhood · 1.0%",
+   "detail": "264% → 2098%（+694%） · TVL $52.6K",
    "pool": "robinhood|0x31a89afd92f9397465649ad03226c52292fc1ae5",
-   "prev": null,
+   "prev": {
+    "apr": 264.42824,
+    "tvl": 46667.7953
+   },
    "now": {
-    "tvl": 46667.7953,
-    "apr": 264.42824
+    "apr": 2098.29168,
+    "tvl": 52554.5872
+   }
+  },
+  {
+   "type": "apr_jump",
+   "level": "info",
+   "title": "APR 飙升 · MU/USDG · Robinhood · 0.021%",
+   "detail": "667% → 1071%（+61%） · TVL $92.7K",
+   "pool": "robinhood|0x2c5e1da832751a260682d7b3816cdf911e257b96",
+   "prev": {
+    "apr": 667.3737,
+    "tvl": 57122.6347
+   },
+   "now": {
+    "apr": 1071.33305,
+    "tvl": 92749.6756
+   }
+  },
+  {
+   "type": "top_rank",
+   "level": "info",
+   "title": "新进 APR 前 5 · DJT/USDG · Robinhood · 1.0%",
+   "detail": "上次第 9 名 → 当前第 1 名 · APY 2098%",
+   "pool": "robinhood|0x31a89afd92f9397465649ad03226c52292fc1ae5",
+   "prev": {
+    "rank": 9
+   },
+   "now": {
+    "rank": 1,
+    "apr": 2098.29168
+   }
+  },
+  {
+   "type": "top_rank",
+   "level": "info",
+   "title": "新进 APR 前 5 · AMC/USDC · Solana · ?",
+   "detail": "上次第 8 名 → 当前第 4 名 · APY 551%",
+   "pool": "solana|crq38vjwre7tb4iabufaatth6qukaidqtmdueijkgox4",
+   "prev": {
+    "rank": 8
+   },
+   "now": {
+    "rank": 4,
+    "apr": 551.16
    }
   },
   {
    "type": "tvl_swing",
    "level": "info",
-   "title": "TVL 暴涨 · META/USDG · Robinhood · 0.05%",
-   "detail": "$137.4K → $272.9K（+99%）",
-   "pool": "robinhood|0xbfeb2e8adc8ad18878cb4c625e24030b9671e44d",
+   "title": "TVL 暴涨 · MU/USDG · Robinhood · 0.021%",
+   "detail": "$57.1K → $92.7K（+62%）",
+   "pool": "robinhood|0x2c5e1da832751a260682d7b3816cdf911e257b96",
    "prev": {
-    "tvl": 137353.9195
+    "tvl": 57122.6347
    },
    "now": {
-    "tvl": 272942.3753
+    "tvl": 92749.6756
    }
   }
  ]
