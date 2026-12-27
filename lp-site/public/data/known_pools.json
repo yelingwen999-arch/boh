@@ -1,8 +1,9 @@
 {
- "updated": "2026-12-26T22:06:46+00:00",
+ "updated": "2026-12-27T05:18:13+00:00",
  "pools": [
   "base|0x086a1447d0851f0aea9d09d6c547fec8e97be413",
   "base|0x0bf58fe0fac935ac69595c19b12ba0d75e3f8c0e",
+  "base|0x0cabc1f570fc7e80af454b5bc839b4014b4acfd1",
   "base|0x0f9392c6c3fde1066f2e1c32b5536fb63897b64d",
   "base|0x138cb591c4a7d854d796e1906af8228d84cb7642",
   "base|0x16c70f04c3080a127486cdf5a4c33c066bbf47c3",
